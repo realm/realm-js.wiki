@@ -1,4 +1,4 @@
-Here are 3 options for supporting chrome debugging in the react binding:
+Because our react-native binding implementation is built on JSCore it does not work when users are debugging using chrome. Here are 3 options for supporting chrome debugging in the react binding:
 
 #### 1 - Don't support it
 Obviously the simplest option, but this may be a deal-breaker for many users. We need to figure out how to prioritize this feature in general.
