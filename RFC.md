@@ -1,1 +1,0 @@
-This is where all our Request for Comments live.
